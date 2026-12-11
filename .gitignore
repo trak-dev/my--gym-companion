@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+
+# Kotlin
+.kotlin/
+
+# Machine-local configuration
+local.properties
+
+# IDE
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing material - never commit
+*.jks
+*.keystore
+keystore.properties
+
+# Packaged outputs
+*.apk
+*.aab
+*.ap_
+
+# OS
+.DS_Store
